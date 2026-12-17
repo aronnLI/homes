@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Видео-инструкции — A-frame Shalash и Barnhouse</title>
+<meta name="description" content="Видео-инструкции для гостей: как выехать из домика, как устроен дом и как правильно топить баню. A-frame Shalash и Barnhouse, Сургут.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#11120f">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#top">К короткому описанию</a>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="index.html">
+      <b>Видео-инструкции</b>
+      <i>Два дома в Сургуте</i>
+    </a>
+    <a class="btn btn--ghost btn--sm" href="#admin">Управление видео</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="sect" aria-labelledby="bannerTitle">
+    <div class="wrap">
+      <p class="kicker">Для гостей</p>
+      <h1 id="bannerTitle">Видео-инструкции</h1>
+      <p class="sect__lead" id="bannerLead">Как выехать, как устроен дом и как правильно топить баню.</p>
+
+      <div class="tabs" role="group" aria-label="Выбор дома">
+        <button class="tab is-active" type="button" data-house="aframe" aria-pressed="true">A-frame</button>
+        <button class="tab" type="button" data-house="barnhouse" aria-pressed="false">Barnhouse</button>
+      </div>
+
+      <h2 class="house-name" id="houseName">A-frame Shalash</h2>
+      <p class="sect__lead" id="houseIntro"></p>
+
+      <div class="list" id="list"></div>
+    </div>
+  </section>
+
+  <section class="sect sect--alt" id="admin" aria-labelledby="adminTitle">
+    <div class="wrap wrap--narrow">
+      <p class="kicker">Для владельца</p>
+      <h2 id="adminTitle">Управление видео</h2>
+      <p class="sect__lead">Перетаскивайте видео прямо из проводника в поля ниже — можно несколько сразу, по одному в каждый слот. Видео сразу появляется на странице. Кнопка «Скопировать обновлённый videos.js» даёт готовый код — пришлите его в MultiTool, чтобы я вписал видео в файл сайта навсегда.</p>
+
+      <div id="adminPanel">
+        <p class="ok-note" id="adminSaved" hidden>Ссылка сохранена — видео обновилось на странице.</p>
+        <div id="editor"></div>
+        <p class="note" id="copyHint" hidden>Код скопирован в буфер.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p class="foot__legal"><span id="legalName" hidden></span>© 2026. Видео-инструкции для гостей.</p>
+    <a class="btn btn--ghost btn--sm" id="phoneLink" href="tel:"></a>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/videos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
