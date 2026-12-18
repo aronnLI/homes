@@ -123,7 +123,7 @@
       const cap = document.createElement('p');
       cap.className = 'vid__cap';
       cap.textContent = v.caption;
-      html.appendChild(cap);
+      html.prepend(cap);
     }
 
     return html;
