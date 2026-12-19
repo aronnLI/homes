@@ -204,3 +204,15 @@ a { color: var(--gold); }
 .foot { border-top: 1px solid var(--line-soft); padding-block: 28px; }
 .foot__in { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; }
 .foot__legal { font-size: .85rem; color: var(--muted); }
+
+/* телефоны для связи */
+.foot__phones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.foot__phones-label { font-size: .85rem; color: var(--muted); }
+.foot__phone {
+  display: inline-flex; align-items: baseline; gap: 6px;
+  padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px;
+  font-size: .9rem; font-weight: 700; color: var(--text); text-decoration: none;
+  transition: border-color .2s, color .2s;
+}
+.foot__phone:hover { border-color: var(--gold); color: var(--gold); }
+.foot__phone i { font-style: normal; font-size: .78rem; font-weight: 600; color: var(--muted); }
