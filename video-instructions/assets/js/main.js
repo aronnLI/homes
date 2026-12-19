@@ -435,6 +435,20 @@
         n.hidden = false;
       }
     }
+    const phonesBox = $('#phones');
+    if (phonesBox && CFG && CFG.phones && CFG.phones.length) {
+      CFG.phones.forEach((p) => {
+        const a = document.createElement('a');
+        a.className = 'foot__phone';
+        a.href = 'tel:' + p.raw;
+        const num = document.createElement('span');
+        num.textContent = p.text;
+        const who = document.createElement('i');
+        who.textContent = p.name;
+        a.append(num, who);
+        phonesBox.appendChild(a);
+      });
+    }
 
     buildEditor();
   };
