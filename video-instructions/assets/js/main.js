@@ -194,6 +194,13 @@
         body.append(media);
       }
 
+      if (sec.afterText && sec.afterText.length) {
+        const afterWrap = document.createElement('div');
+        afterWrap.className = 'card__text card__after';
+        afterWrap.innerHTML = sec.afterText.join('');
+        body.append(afterWrap);
+      }
+
       card.append(head, body);
       shell.appendChild(card);
     });
